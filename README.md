@@ -1,10 +1,8 @@
-# Traffic-Management-Swarm-Topology-
+# Traffic Management Swarm Topology
 
-**Immediate constraint:** get a bounded useful product sold to fund development. Pricing, licensing and buyer value belong alongside engineering. Government and commercial buyers can be anywhere.
+A mobility research and coordination project exploring how journeys can be distributed across connected road networks. It studies routing decisions, congestion effects and evidence-backed comparisons for potential commercial and public-sector evaluations.
 
-**Evidence constraint:** preserve observations, decisions and provenance. Coordinated routing must account for congestion its own recommendations create; measured comparisons establish usefulness.
-
-is a trafic management research and coordination hub for distributing journeys intelligently across connected road networks. It models how routing decisions change congestion, compares alternatives, and preserves the evidence behind recommendations. 
+**Evidence constraint:** preserve observations, decisions and provenance. Coordinated routing must account for congestion its own recommendations create; measured comparisons establish usefulness. The present research is not a deployed traffic-control service.
 
 ## Place in the Atlas ecosystem
 
